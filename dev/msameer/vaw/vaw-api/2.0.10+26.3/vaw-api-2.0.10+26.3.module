@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.msameer.vaw",
+    "module": "vaw-api",
+    "version": "2.0.10+26.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vaw-api-2.0.10+26.3.jar",
+          "url": "vaw-api-2.0.10+26.3.jar",
+          "size": 62913,
+          "sha512": "d56a450cee3bbd765e2de7dccc6e189dc13c7ff219728e723d69efe5e060365331ae319ef9c6a4ac716c97b5606f40f585513e9170f744fd3b7d7f64b552517d",
+          "sha256": "fac717cb52d72efd8390fb1f2be8634033c1357ecf7c7c68422a78949fe26398",
+          "sha1": "d347e0731b49c62d25404c5f7648b1cd7d6082e0",
+          "md5": "5a08998ba339a936a16d7a8403ddf657"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.19.5"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.160.7+26.3"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-language-kotlin",
+          "version": {
+            "requires": "1.14.1+kotlin.2.4.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vaw-api-2.0.10+26.3.jar",
+          "url": "vaw-api-2.0.10+26.3.jar",
+          "size": 62913,
+          "sha512": "d56a450cee3bbd765e2de7dccc6e189dc13c7ff219728e723d69efe5e060365331ae319ef9c6a4ac716c97b5606f40f585513e9170f744fd3b7d7f64b552517d",
+          "sha256": "fac717cb52d72efd8390fb1f2be8634033c1357ecf7c7c68422a78949fe26398",
+          "sha1": "d347e0731b49c62d25404c5f7648b1cd7d6082e0",
+          "md5": "5a08998ba339a936a16d7a8403ddf657"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "vaw-api-2.0.10+26.3-sources.jar",
+          "url": "vaw-api-2.0.10+26.3-sources.jar",
+          "size": 45806,
+          "sha512": "53c9cd56a11b768c99da052f11b30cf221be21ace83deef9424ecd70952cf7e69a9d6c3931e4a9b71ec0622534a349fe72028591377bc5ab00469072ce08bd1c",
+          "sha256": "1e02283ab4bd57930d301de76fe4b9f611710b806bbf76fcf88b9bf2bf1b8088",
+          "sha1": "4d1e273dbb8874f5f8b4c2aea6b00d8c70b8b2d2",
+          "md5": "6f7d9768966eb2e828fd9eb63683d8a8"
+        }
+      ]
+    }
+  ]
+}
